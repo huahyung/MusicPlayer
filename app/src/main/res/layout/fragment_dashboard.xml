@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/_37180f65f06051ec0dc3da71a1f89e5"
+    android:backgroundTint="#999393"
+    android:backgroundTintMode="multiply"
+    tools:context=".ui.dashboard.DashboardFragment">
+
+    <ImageView
+        android:id="@+id/cover"
+        android:layout_width="172dp"
+        android:layout_height="387dp"
+        android:layout_marginBottom="64dp"
+        android:scaleType="fitStart"
+        android:src="@drawable/main1"
+        app:layout_constraintBottom_toBottomOf="@+id/imageView3"
+        app:layout_constraintEnd_toEndOf="@+id/imageView3"
+        app:layout_constraintHorizontal_bias="0.496"
+        app:layout_constraintStart_toStartOf="@+id/imageView3" />
+
+    <ImageView
+        android:id="@+id/imageView3"
+        android:layout_width="305dp"
+        android:layout_height="515dp"
+        android:layout_marginStart="35dp"
+        android:layout_marginTop="59dp"
+        android:layout_marginEnd="35dp"
+        android:layout_marginBottom="59dp"
+        android:src="@drawable/_ewe23"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <ImageButton
+        android:id="@+id/stopbut"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="100dp"
+        android:layout_marginBottom="112dp"
+        android:backgroundTint="#00FFFFFF"
+        android:src="@drawable/_42"
+        app:layout_constraintBottom_toBottomOf="@+id/imageView3"
+        app:layout_constraintStart_toStartOf="@+id/imageView3" />
+
+
+
+    <ImageButton
+        android:id="@+id/lastbutt"
+        android:layout_width="40dp"
+        android:layout_height="28dp"
+        android:layout_marginStart="-7dp"
+        android:layout_marginBottom="148dp"
+        android:backgroundTint="#00FFFFFF"
+        android:src="@drawable/_222222"
+        app:layout_constraintBottom_toBottomOf="@+id/imageView3"
+        app:layout_constraintEnd_toEndOf="@+id/imageView3"
+        app:layout_constraintHorizontal_bias="0.252"
+        app:layout_constraintStart_toStartOf="@+id/imageView3" />
+
+    <ImageButton
+        android:id="@+id/nextbut"
+        android:layout_width="44dp"
+        android:layout_height="28dp"
+        android:layout_marginStart="29dp"
+        android:layout_marginBottom="148dp"
+        android:backgroundTint="#00FFFFFF"
+        android:src="@drawable/_212321"
+        app:layout_constraintBottom_toBottomOf="@+id/imageView3"
+        app:layout_constraintEnd_toEndOf="@+id/imageView3"
+        app:layout_constraintHorizontal_bias="0.727"
+        app:layout_constraintStart_toStartOf="@+id/imageView3"
+        app:tint="#0AFFFFFF" />
+
+    <ImageButton
+        android:id="@+id/buttonBC"
+        android:layout_width="89dp"
+        android:layout_height="34dp"
+        android:layout_marginStart="64dp"
+        android:layout_marginTop="16dp"
+        android:layout_marginEnd="20dp"
+        android:layout_marginBottom="18dp"
+        android:background="@drawable/bb1bf"
+        android:src="@drawable/bb1bf"
+        app:layout_constraintBottom_toTopOf="@+id/imageView3"
+        app:layout_constraintEnd_toStartOf="@+id/buttomMA"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="1.0" />
+
+    <ImageButton
+        android:id="@+id/buttomMA"
+        android:layout_width="88dp"
+        android:layout_height="37dp"
+        android:layout_marginStart="84dp"
+        android:layout_marginTop="16dp"
+        android:layout_marginEnd="86dp"
+        android:layout_marginBottom="18dp"
+        android:background="@drawable/buttonnms"
+        android:src="@drawable/buttonnms"
+        app:layout_constraintBottom_toTopOf="@+id/imageView3"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/buttonBC"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="1.0" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

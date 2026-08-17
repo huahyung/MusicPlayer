@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">ПрогулочныйПлеер</string>
+    <string name="title_home">Моя музыка</string>
+    <string name="title_dashboard">Плеер</string>
+    <string name="title_notifications">Настройки</string>
+
+</resources>
